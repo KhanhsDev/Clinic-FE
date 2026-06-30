@@ -1,0 +1,535 @@
+{
+  "header": {
+    "notifications": {
+      "title": "Thong bao",
+      "unreadCount": "{count, plural, =0 {Khong co thong bao chua doc} =1 {# thong bao chua doc} other {# thong bao chua doc}}",
+      "markAllAsRead": "Danh dau da doc",
+      "viewAll": "Xem tat ca thong bao",
+      "emptyTitle": "Chua co thong bao",
+      "emptyDescription": "Cap nhat lich hen, tin nhan va phong kham se hien thi tai day."
+    }
+  },
+  "error": {
+    "badge": "Lỗi hệ thống",
+    "title": "Có lỗi xảy ra",
+    "description": "Ứng dụng gặp sự cố không mong muốn. Chúng tôi đã ghi nhận vấn đề này và đang xử lý.",
+    "details": "Chi tiết lỗi",
+    "errorId": "Mã lỗi (Error ID)",
+    "stackTrace": "Stack trace (chỉ dev)",
+    "retry": "Thử lại",
+    "home": "Về trang chủ",
+    "supportPrefix": "Vẫn gặp vấn đề?",
+    "supportLink": "Liên hệ hỗ trợ"
+  },
+  "landingPage": {
+    "banner": {
+      "bookNow": "Đặt lịch ngay",
+      "slides": {
+        "comprehensiveCare": {
+          "title": "Chăm sóc sức khỏe toàn diện",
+          "subtitle": "Đội ngũ bác sĩ giàu kinh nghiệm, trang thiết bị hiện đại"
+        },
+        "onlineBooking": {
+          "title": "Đặt lịch khám online dễ dàng",
+          "subtitle": "Tiết kiệm thời gian, không cần chờ đợi"
+        },
+        "support": {
+          "title": "Tư vấn sức khỏe 24/7",
+          "subtitle": "Luôn đồng hành cùng sức khỏe của bạn"
+        }
+      }
+    },
+    "about": {
+      "title": "Phòng Khám An Khang",
+      "description": "Với hơn 15 năm kinh nghiệm, chúng tôi cam kết mang đến dịch vụ chăm sóc sức khỏe chất lượng cao với đội ngũ bác sĩ giàu kinh nghiệm và trang thiết bị hiện đại.",
+      "stats": {
+        "trustedPatients": "Bệnh nhân tin tưởng",
+        "experience": "Năm kinh nghiệm",
+        "specialistDoctors": "Bác sĩ chuyên khoa",
+        "satisfaction": "Hài lòng"
+      }
+    },
+    "specialties": {
+      "badge": "Chuyên khoa",
+      "title": "Chuyên khoa y tế",
+      "description": "Đội ngũ bác sĩ chuyên môn cao và trang thiết bị hiện đại hỗ trợ đa dạng dịch vụ chăm sóc sức khỏe.",
+      "viewAll": "Xem tất cả chuyên khoa →"
+    },
+    "featuredDoctors": {
+      "badge": "Đội ngũ bác sĩ",
+      "title": "Bác sĩ nổi bật",
+      "description": "Các bác sĩ được đánh giá cao tại MedCare",
+      "experienceYears": "{count} năm",
+      "consultationFee": "Phí tư vấn",
+      "viewAll": "Xem tất cả bác sĩ →"
+    },
+    "servicesPreview": {
+      "title": "Dịch vụ nổi bật",
+      "description": "Gói khám sức khỏe toàn diện với giá ưu đãi",
+      "registerNow": "Đăng ký ngay"
+    },
+    "doctorsPreview": {
+      "title": "Đội ngũ bác sĩ",
+      "description": "Bác sĩ giàu kinh nghiệm, tận tâm với nghề",
+      "experience": "Kinh nghiệm",
+      "viewMore": "Xem thêm"
+    },
+    "specialtiesPreview": {
+      "title": "Chuyên khoa nổi bật",
+      "description": "Đa dạng chuyên khoa với đội ngũ bác sĩ giàu kinh nghiệm",
+      "viewDetail": "Xem chi tiết"
+    },
+    "process": {
+      "title": "Quy trình đặt lịch",
+      "description": "4 bước đơn giản để đặt lịch khám",
+      "steps": {
+        "chooseDoctor": {
+          "title": "Chọn bác sĩ",
+          "description": "Chọn chuyên khoa và bác sĩ phù hợp"
+        },
+        "chooseTime": {
+          "title": "Chọn giờ khám",
+          "description": "Lựa chọn ngày giờ khám thuận tiện"
+        },
+        "enterInfo": {
+          "title": "Điền thông tin",
+          "description": "Cung cấp thông tin cá nhân"
+        },
+        "confirm": {
+          "title": "Xác nhận",
+          "description": "Nhận mã xác nhận qua SMS/Email"
+        }
+      }
+    },
+    "howItWorks": {
+      "badge": "Cách thức hoạt động",
+      "title": "Đặt lịch khám trong 4 bước đơn giản",
+      "description": "Chỉ với vài thao tác đơn giản là bạn đã có lịch hẹn với bác sĩ.",
+      "note": "Không cần phải xếp hàng chờ đợi.",
+      "doneMark": "✓",
+      "cta": "Đặt Khám Ngay",
+      "steps": {
+        "findDoctor": {
+          "title": "Tìm kiếm Bác sĩ",
+          "description": "Tìm kiếm theo chuyên khoa, xem hồ sơ và đánh giá của bệnh nhân, sau đó chọn bác sĩ phù hợp nhất với nhu cầu của bạn."
+        },
+        "bookAppointment": {
+          "title": "Đặt Lịch Khám",
+          "description": "Chọn ngày và giờ phù hợp với thời gian rảnh của bác sĩ, được xác nhận chỉ trong vài giây."
+        },
+        "getConfirmation": {
+          "title": "Nhận Xác Nhận",
+          "description": "Nhận xác nhận ngay lập tức qua Email hoặc SMS, cùng với lời nhắc tự động trước buổi khám của bạn."
+        },
+        "visitAndReview": {
+          "title": "Khám & Đánh giá",
+          "description": "Đến đúng giờ và được khám theo thứ tự. Sau buổi khám, hãy để lại đánh giá để giúp đỡ cộng đồng."
+        }
+      }
+    },
+    "testimonials": {
+      "title": "Đánh giá của bệnh nhân",
+      "description": "Trải nghiệm thực tế từ khách hàng",
+      "patientLabel": "Bệnh nhân"
+    },
+    "news": {
+      "title": "Tin tức y tế",
+      "description": "Cập nhật kiến thức sức khỏe mới nhất",
+      "readMore": "Đọc thêm"
+    },
+    "footer": {
+      "contact": "Liên hệ",
+      "fallbackAddress": "123 Đường ABC, Quận XYZ, TP. Hà Nội",
+      "hotline": "Hotline",
+      "mondayToSaturday": "T2-T7",
+      "sunday": "CN",
+      "quickLinks": "Liên kết nhanh",
+      "links": {
+        "about": "Giới thiệu",
+        "doctors": "Đội ngũ bác sĩ",
+        "services": "Dịch vụ khám",
+        "news": "Tin tức y tế",
+        "privacy": "Chính sách bảo mật",
+        "terms": "Điều khoản sử dụng"
+      },
+      "map": "Bản đồ",
+      "copyright": "© {year} {clinicName}. Đồng hành vì sức khỏe tốt hơn."
+    }
+  },
+  "greeting": "Xin chào, tôi là một ứng dụng Next.js với hỗ trợ đa ngôn ngữ!",
+  "doctorScheduleExceptions": {
+    "title": "Ngoại lệ lịch làm việc",
+    "subtitle": "Quản lý ngày nghỉ phép và lịch làm thêm cuối tuần.",
+    "types": {
+      "all": "Tất cả",
+      "leave": "Nghỉ phép",
+      "extra": "Làm thêm"
+    },
+    "filters": {
+      "type": "Loại",
+      "month": "Tháng",
+      "year": "Năm"
+    },
+    "months": {
+      "0": "Tháng 1",
+      "1": "Tháng 2",
+      "2": "Tháng 3",
+      "3": "Tháng 4",
+      "4": "Tháng 5",
+      "5": "Tháng 6",
+      "6": "Tháng 7",
+      "7": "Tháng 8",
+      "8": "Tháng 9",
+      "9": "Tháng 10",
+      "10": "Tháng 11",
+      "11": "Tháng 12"
+    },
+    "weekdays": {
+      "sun": "CN",
+      "mon": "T2",
+      "tue": "T3",
+      "wed": "T4",
+      "thu": "T5",
+      "fri": "T6",
+      "sat": "T7"
+    },
+    "calendar": {
+      "title": "Lịch theo tháng",
+      "description": "Ngày ngoại lệ được tô màu theo loại."
+    },
+    "table": {
+      "title": "Danh sách ngoại lệ",
+      "description": "Có {count} ngoại lệ trong khoảng thời gian này.",
+      "loading": "Đang tải ngoại lệ...",
+      "empty": "Không có ngoại lệ lịch làm việc phù hợp bộ lọc.",
+      "columns": {
+        "exceptionDate": "Ngày",
+        "type": "Loại",
+        "reason": "Lý do",
+        "actions": "Thao tác"
+      }
+    },
+    "form": {
+      "createTitle": "Tạo ngoại lệ",
+      "editTitle": "Chỉnh sửa ngoại lệ",
+      "description": "Nghỉ phép áp dụng cho ngày trong tuần. Làm thêm áp dụng cho cuối tuần.",
+      "typeHint": "Loại được gợi ý tự động theo thứ của ngày đã chọn.",
+      "fields": {
+        "exceptionDate": "Ngày ngoại lệ",
+        "type": "Loại",
+        "reason": "Lý do"
+      },
+      "placeholders": {
+        "reason": "Nhập lý do ngắn gọn"
+      },
+      "validation": {
+        "dateRequired": "Vui lòng chọn ngày ngoại lệ.",
+        "pastDate": "Không được chọn ngày trong quá khứ.",
+        "duplicateDate": "Ngày này đã có ngoại lệ.",
+        "typeRequired": "Vui lòng chọn loại ngoại lệ.",
+        "dayType": "Nghỉ phép phải là Thứ 2-Thứ 6, làm thêm phải là Thứ 7-Chủ nhật.",
+        "reasonRequired": "Vui lòng nhập lý do."
+      }
+    },
+    "actions": {
+      "create": "Tạo ngoại lệ",
+      "edit": "Sửa",
+      "delete": "Xóa",
+      "cancel": "Hủy",
+      "save": "Lưu"
+    },
+    "deleteDialog": {
+      "title": "Xóa ngoại lệ",
+      "description": "Xóa ngoại lệ lịch làm việc ngày {date}? Thao tác này không thể hoàn tác.",
+      "cancel": "Hủy",
+      "confirm": "Xóa"
+    },
+    "pagination": {
+      "previous": "Trước",
+      "next": "Sau",
+      "page": "Trang {page} / {totalPages}"
+    }
+  },
+  "admin": {
+    "dashboard": {
+      "title": "Bảng điều khiển",
+      "subtitle": "Tổng quan và thao tác nhanh",
+      "totalUsers": "Tổng người dùng",
+      "totalAppointments": "Tổng lịch hẹn",
+      "totalReports": "Tổng báo cáo",
+      "activeToday": "Hoạt động hôm nay",
+      "fromLastMonth": "so với tháng trước",
+      "recentActivity": "Hoạt động gần đây",
+      "activityType": "Loại",
+      "activityTitle": "Tiêu đề",
+      "activityDesc": "Mô tả",
+      "activityTime": "Thời gian",
+      "activityStatus": "Trạng thái",
+      "noActivity": "Không có hoạt động gần đây"
+    },
+    "users": {
+      "title": "Quản lý người dùng",
+      "subtitle": "Quản lý người dùng hệ thống và vai trò",
+      "addUser": "Thêm người dùng",
+      "searchPlaceholder": "Tìm kiếm người dùng...",
+      "filterRole": "Lọc theo vai trò",
+      "filterStatus": "Lọc theo trạng thái",
+      "allRoles": "Tất cả vai trò",
+      "allStatuses": "Tất cả trạng thái",
+      "name": "Tên",
+      "email": "Email",
+      "phone": "Số điện thoại",
+      "gender": "Giới tính",
+      "role": "Vai trò",
+      "status": "Trạng thái",
+      "createdAt": "Ngày tạo",
+      "actions": "Thao tác",
+      "noResults": "Không tìm thấy người dùng phù hợp",
+      "editUser": "Sửa người dùng",
+      "cancel": "Hủy",
+      "save": "Lưu",
+      "create": "Tạo mới",
+      "deleteConfirmTitle": "Xóa người dùng",
+      "deleteConfirmDesc": "Bạn có chắc chắn muốn xóa người dùng này? Hành động này không thể hoàn tác.",
+      "delete": "Xóa"
+    },
+    "reports": {
+      "title": "Báo cáo",
+      "subtitle": "Xem và quản lý báo cáo hệ thống",
+      "searchPlaceholder": "Tìm kiếm báo cáo...",
+      "filterType": "Lọc theo loại",
+      "filterStatus": "Lọc theo trạng thái",
+      "allTypes": "Tất cả loại",
+      "allStatuses": "Tất cả trạng thái",
+      "title_col": "Tiêu đề báo cáo",
+      "type": "Loại",
+      "status": "Trạng thái",
+      "generatedAt": "Ngày tạo",
+      "generatedBy": "Người tạo",
+      "actions": "Thao tác",
+      "noResults": "Không tìm thấy báo cáo phù hợp",
+      "fromDate": "Từ ngày",
+      "toDate": "Đến ngày"
+    },
+    "services": {
+      "title": "Quản lý dịch vụ",
+      "subtitle": "Quản lý dịch vụ phòng khám, giá, ưu đãi và trạng thái hiển thị",
+      "createButton": "Tạo dịch vụ",
+      "searchPlaceholder": "Tìm kiếm dịch vụ...",
+      "filterPlaceholder": "Lọc dịch vụ",
+      "allServices": "Tất cả dịch vụ",
+      "active": "Đang hoạt động",
+      "inactive": "Ngừng hoạt động",
+      "featured": "Nổi bật",
+      "none": "Không có",
+      "total": "{count} dịch vụ",
+      "previous": "Trước",
+      "next": "Sau",
+      "durationValue": "{count} phút",
+      "toggleActive": "Bật tắt trạng thái hoạt động",
+      "toggleFeatured": "Bật tắt trạng thái nổi bật",
+      "noResults": "Không tìm thấy dịch vụ phù hợp",
+      "createService": "Tạo dịch vụ",
+      "editService": "Sửa dịch vụ",
+      "deleteTitle": "Xóa dịch vụ",
+      "deleteDescription": "Bạn có chắc chắn muốn xóa {name}? Hành động này không thể hoàn tác.",
+      "thisService": "dịch vụ này",
+      "cancel": "Hủy",
+      "save": "Lưu",
+      "create": "Tạo mới",
+      "delete": "Xóa",
+      "columns": {
+        "image": "Ảnh",
+        "name": "Tên",
+        "duration": "Thời lượng",
+        "price": "Giá",
+        "promotionalPrice": "Giá ưu đãi",
+        "featured": "Nổi bật",
+        "status": "Trạng thái",
+        "actions": "Thao tác"
+      },
+      "fields": {
+        "name": "Tên",
+        "slug": "Slug",
+        "description": "Mô tả",
+        "duration": "Thời lượng",
+        "price": "Giá",
+        "promotionalPrice": "Giá ưu đãi",
+        "image": "URL ảnh",
+        "isFeatured": "Nổi bật",
+        "isActive": "Đang hoạt động"
+      },
+      "validation": {
+        "required": "Trường này là bắt buộc",
+        "url": "Nhập URL ảnh hợp lệ",
+        "minDuration": "Thời lượng tối thiểu là 1 phút",
+        "minPrice": "Giá không được âm"
+      }
+    },
+    "staff": {
+      "dashboard": {
+        "title": "Bảng điều khiển nhân viên",
+        "subtitle": "Tổng quan và thao tác nhanh",
+        "todayAppointments": "Lịch hẹn hôm nay",
+        "checkedIn": "Đã check-in",
+        "pendingInvoices": "Hóa đơn chưa thanh toán",
+        "completedToday": "Hoàn thành hôm nay",
+        "fromLastMonth": "so với tháng trước",
+        "recentActivity": "Lịch hẹn hôm nay",
+        "activityType": "Loại",
+        "activityTitle": "Bệnh nhân",
+        "activityDesc": "Bác sĩ / Chuyên khoa",
+        "activityTime": "Thời gian",
+        "activityStatus": "Trạng thái",
+        "noActivity": "Không có lịch hẹn hôm nay",
+        "patient": "Bệnh nhân",
+        "time": "Giờ",
+        "doctor": "Bác sĩ",
+        "specialty": "Chuyên khoa",
+        "status": "Trạng thái",
+        "checkIn": "Check-in",
+        "checkedInStatus": "Đã check-in",
+        "inProgressStatus": "Đang khám",
+        "waitingStatus": "Đang chờ",
+        "searchPlaceholder": "Tìm kiếm theo tên hoặc SĐT...",
+        "filterDate": "Lọc theo ngày",
+        "filterStatus": "Lọc theo trạng thái",
+        "allStatuses": "Tất cả trạng thái",
+        "allDates": "Tất cả ngày",
+        "actions": "Thao tác",
+        "noAppointments": "Không tìm thấy lịch hẹn",
+        "checkInTitle": "Check-in bệnh nhân",
+        "checkInDescription": "Xác nhận bệnh nhân đã đến và đang chờ khám.",
+        "confirm": "Xác nhận check-in",
+        "cancelling": "Đang hủy...",
+        "confirming": "Đang xác nhận...",
+        "invoice": {
+          "title": "Hóa đơn",
+          "subtitle": "Quản lý hóa đơn và thanh toán",
+          "searchPlaceholder": "Tìm kiếm hóa đơn...",
+          "filterStatus": "Lọc theo trạng thái",
+          "filterDateRange": "Khoảng ngày",
+          "allStatuses": "Tất cả trạng thái",
+          "invoiceNumber": "Mã hóa đơn",
+          "patient": "Bệnh nhân",
+          "date": "Ngày",
+          "total": "Tổng tiền",
+          "balance": "Còn nợ",
+          "status": "Trạng thái",
+          "actions": "Thao tác",
+          "view": "Xem",
+          "markAsPaid": "Đánh dấu đã thanh toán",
+          "noInvoices": "Không tìm thấy hóa đơn",
+          "paid": "Đã thanh toán",
+          "unpaid": "Chưa thanh toán",
+          "cancelled": "Đã hủy",
+          "fromDate": "Từ ngày",
+          "toDate": "Đến ngày"
+        }
+      }
+    },
+    "specialties": {
+      "title": "Quan ly chuyen khoa",
+      "subtitle": "Quan ly chuyen khoa y te, thu tu hien thi, loai va trang thai cong khai",
+      "createButton": "Tao chuyen khoa",
+      "searchPlaceholder": "Tim kiem chuyen khoa...",
+      "statusFilterPlaceholder": "Loc theo trang thai",
+      "typeFilterPlaceholder": "Loc theo loai",
+      "allStatuses": "Tat ca trang thai",
+      "allTypes": "Tat ca loai chuyen khoa",
+      "active": "Dang hoat dong",
+      "inactive": "Ngung hoat dong",
+      "total": "{count} chuyen khoa",
+      "previous": "Truoc",
+      "next": "Sau",
+      "toggleActive": "Bat tat trang thai hoat dong",
+      "noResults": "Khong tim thay chuyen khoa phu hop",
+      "createSpecialty": "Tao chuyen khoa",
+      "editSpecialty": "Sua chuyen khoa",
+      "deleteTitle": "Xoa chuyen khoa",
+      "deleteDescription": "Ban co chac chan muon xoa {name}? Hanh dong nay khong the hoan tac.",
+      "thisSpecialty": "chuyen khoa nay",
+      "cancel": "Huy",
+      "save": "Luu",
+      "create": "Tao moi",
+      "delete": "Xoa",
+      "columns": {
+        "image": "Anh",
+        "name": "Ten",
+        "slug": "Slug",
+        "specialtyType": "Loai",
+        "displayOrder": "Thu tu",
+        "status": "Trang thai",
+        "actions": "Thao tac"
+      },
+      "fields": {
+        "name": "Ten",
+        "slug": "Slug",
+        "description": "Mo ta",
+        "image": "URL anh",
+        "specialtyType": "Loai chuyen khoa",
+        "displayOrder": "Thu tu hien thi",
+        "isActive": "Dang hoat dong"
+      },
+      "validation": {
+        "required": "Truong nay la bat buoc",
+        "url": "Nhap URL anh hop le",
+        "minDisplayOrder": "Thu tu hien thi khong duoc am"
+      },
+      "types": {
+        "GENERAL": "Tong quat",
+        "SURGERY": "Ngoai khoa",
+        "PEDIATRICS": "Nhi khoa",
+        "DERMATOLOGY": "Da lieu",
+        "CARDIOLOGY": "Tim mach",
+        "ORTHOPEDICS": "Co xuong khop",
+        "NEUROLOGY": "Than kinh",
+        "PSYCHIATRY": "Tam than",
+        "GYNECOLOGY": "Phu khoa",
+        "ENDOCRINOLOGY": "Noi tiet"
+      }
+    }
+  },
+  "services": {
+    "heroBadge": "Dịch vụ y tế",
+    "heroTitle": "Tìm gói chăm sóc phù hợp cho lịch hẹn tiếp theo",
+    "heroDescription": "Xem các dịch vụ đang hoạt động, so sánh thời lượng và chi phí, sau đó đặt lịch trực tiếp với đội ngũ chăm sóc.",
+    "heroCalloutTitle": "Đặt lịch trực tuyến dễ dàng",
+    "heroCalloutDescription": "Chọn dịch vụ trước để luồng đặt lịch chuẩn bị đúng thông tin cần thiết.",
+    "allServices": "Dịch vụ hiện có",
+    "searchPlaceholder": "Tìm theo tên dịch vụ...",
+    "resultCount": "{count} dịch vụ hiện có",
+    "featured": "Nổi bật",
+    "durationValue": "{count} phút",
+    "bookNow": "Đặt lịch",
+    "emptyTitle": "Không tìm thấy dịch vụ",
+    "emptyDescription": "Thử tên dịch vụ khác hoặc xóa tìm kiếm để xem tất cả dịch vụ hiện có."
+  },
+  "specialties": {
+    "heroBadge": "Chuyen khoa y te",
+    "heroTitle": "Tim chuyen khoa phu hop voi nhu cau cham soc",
+    "heroDescription": "Xem cac chuyen khoa dang hoat dong, so sanh linh vuc cham soc va ket noi voi bac si phu hop voi trieu chung hoac ke hoach dieu tri.",
+    "heroCalloutTitle": "Lo trinh cham soc chuyen sau",
+    "heroCalloutDescription": "Chon chuyen khoa truoc de thu hep ket qua bac si va dat lich nhanh hon.",
+    "allSpecialties": "Chuyen khoa hien co",
+    "searchPlaceholder": "Tim theo ten chuyen khoa...",
+    "typeFilterPlaceholder": "Loc theo loai",
+    "allTypes": "Tat ca loai chuyen khoa",
+    "resultCount": "{count} chuyen khoa hien co",
+    "viewDoctors": "Xem bac si",
+    "emptyTitle": "Khong tim thay chuyen khoa",
+    "emptyDescription": "Thu ten chuyen khoa khac hoac chon loai khac de xem cac chuyen khoa hien co.",
+    "types": {
+      "GENERAL": "Tong quat",
+      "SURGERY": "Ngoai khoa",
+      "PEDIATRICS": "Nhi khoa",
+      "DERMATOLOGY": "Da lieu",
+      "CARDIOLOGY": "Tim mach",
+      "ORTHOPEDICS": "Co xuong khop",
+      "NEUROLOGY": "Than kinh",
+      "PSYCHIATRY": "Tam than",
+      "GYNECOLOGY": "Phu khoa",
+      "ENDOCRINOLOGY": "Noi tiet"
+    }
+  }
+}

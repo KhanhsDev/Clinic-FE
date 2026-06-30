@@ -1,0 +1,153 @@
+.input-container {
+  &[data-label-placement="inside"] {
+    .label-inside-animation {
+      position: absolute;
+      transition: all 0.2s ease;
+      pointer-events: none;
+      color: #686868;
+      font-size: 1.2rem !important;
+      transform: translate(0, -100%);
+      color: #404040;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      color: var(#686868) !important;
+      @apply text-[2rem] font-[500] leading-[2.4rem] transition-all;
+    }
+    .input-section-label-inside {
+      position: relative;
+      display: flex;
+      padding: 1.6rem;
+      align-items: center;
+      gap: 0.8rem;
+      align-self: stretch;
+      transition: all 0.2s;
+      background: #ffffff;
+      border: 1px solid #d9d9d9;
+      border-radius: 8px;
+      height: 7rem;
+
+      input,
+      textarea {
+        outline: none;
+        height: 100%;
+        flex: 1;
+        font-size: 2rem;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 2.4rem;
+        min-width: 0;
+        background-color: transparent !important;
+        caret-color: #000000;
+      }
+      textarea {
+        margin-top: 2.2rem;
+      }
+    }
+
+    .input-label-inside {
+      position: relative;
+      top: 1rem;
+    }
+  }
+
+  display: flex;
+  flex-direction: column;
+  --border-color: var(--border-10);
+  --shadow-color: transparent;
+  --icon-color: white;
+  color: #000000;
+
+  .input-label {
+    font-size: 14px;
+    line-height: 14px;
+    font-style: normal;
+    font-weight: 400;
+    margin-bottom: 8px;
+  }
+
+  .input-section {
+    display: flex;
+    padding: 16px;
+    align-items: center;
+    gap: 8px;
+    align-self: stretch;
+    transition: all 0.2s;
+    background: var(--bg-item);
+    border: 1px solid #d9d9d9;
+    @apply rounded-[0.8rem];
+    height: 60px;
+    input,
+    textarea {
+      outline: none;
+      height: 100%;
+      flex: 1;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 125%;
+      min-width: 0;
+      background-color: transparent !important;
+    }
+    svg {
+      color: #404040;
+      width: 20px;
+      height: 20px;
+    }
+  }
+
+  .input-section input::placeholder,
+  .input-section textarea::placeholder {
+    color: #808080; /* Thay đổi màu sắc của placeholder */
+    opacity: 1; /* Đảm bảo rằng màu sắc được áp dụng đầy đủ */
+    font-size: 16px;
+    font-weight: 500;
+  }
+
+  input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0px 1000px var(--bg-4) inset !important;
+  }
+
+  &.has-error {
+    --border-color: #f04438;
+    --icon-color: #ed3636;
+    --shadow-color: transparent;
+    // &:focus-within {
+    //   --shadow-color: #fee4e2;
+    // }
+  }
+  .leading-icon {
+    margin-left: 0px;
+  }
+
+  .help-icon {
+    margin-right: 0;
+  }
+
+  .error-message {
+    color: #ed3636;
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    padding-left: 8px;
+  }
+}
+
+.login-input {
+  @apply border  border-[var(--border-login-input)] rounded-[0.8rem];
+}
+
+.textarea-hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  resize: none;
+}
+.textarea-hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.input-error::placeholder {
+  color: #f04438 !important;
+  opacity: 1;
+}
